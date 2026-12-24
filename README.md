@@ -50,7 +50,7 @@ cp pet.json spritesheet.webp "$PET_DIR/"
 
 ## 许可与署名
 
-本仓库中的角色图稿、精灵图和预览采用 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。转载时请注明：**“ddseek by @cuiliangruihai, licensed under CC BY 4.0.”** 如果修改后再发布，请说明改动。许可详情见 [`LICENSE`](LICENSE)。
+本仓库中的角色图稿、精灵图和预览采用 [MITNC-1.0（MIT + NO CLAUDE）](https://github.com/the-shop/mitnc) 协议（SPDX: `LicenseRef-MITNC-1.0`；源可用，排除 Anthropic, PBC）。转载时请保留版权声明与协议条款，详情见 [`LICENSE`](LICENSE)。
 
 该角色由 AI 辅助创作，参考了一张用户提供的照片。原始照片没有包含在仓库中。本许可仅覆盖贡献者有权授权的内容，不授予人物肖像、隐私或第三方权利。
 
@@ -72,4 +72,4 @@ The v2 atlas is 1536 × 2288 pixels, RGBA, arranged as 8 columns by 11 rows. Row
 
 Install `pet.json` and `spritesheet.webp` into `${CODEX_HOME:-$HOME/.codex}/pets/ddseek/`. The Chinese section above includes copy-ready commands and a prompt for asking Codex to install the pet.
 
-The artwork and previews are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Credit “ddseek by @cuiliangruihai” and note modifications. The original reference photo is not included; this license does not grant rights held by the subject or third parties.
+The artwork and previews are licensed under [MITNC-1.0 (MIT + NO CLAUDE)](https://github.com/the-shop/mitnc) (SPDX: `LicenseRef-MITNC-1.0`; source-available, excluding Anthropic, PBC). See [`LICENSE`](LICENSE) for full terms. The original reference photo is not included; this license does not grant rights held by the subject or third parties.
